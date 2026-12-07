@@ -1,7 +1,7 @@
 // Next Line service worker: makes the whole app usable offline. vite.config.ts (precacheServiceWorker) copies this
 // file to dist/sw.js and fills in PRECACHE (every built file with a content hash) and VERSION (a hash of the list).
-const VERSION = "8ea3ec7f806c";
-const PRECACHE = ["assets/barlow-condensed-latin-500-BgYH2mbd.woff2","assets/barlow-condensed-latin-600-DepVgxBB.woff2","assets/barlow-condensed-latin-700-v1xN8_Wq.woff2","assets/barlow-latin-400-qiz4-Cze.woff2","assets/barlow-latin-500-BPAOfeC8.woff2","assets/barlow-latin-600-DILqtrty.woff2","assets/main-CyV-m_Ag.css","assets/main-Dntfu3uG.js","assets/map-demo-CV_eDvVA.css","assets/map-demo-CZ4mhb6u.js","assets/tiles-DGhtu_cO.js","brand/icon-base.svg","brand/icon.svg","brand/range-base.svg","favicon.svg","icons/apple-touch-icon-180.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","./","logo.svg","manifest.webmanifest","map-demo.html"];
+const VERSION = "0381eb4b7aec";
+const PRECACHE = ["assets/barlow-condensed-latin-500-BgYH2mbd.woff2","assets/barlow-condensed-latin-600-DepVgxBB.woff2","assets/barlow-condensed-latin-700-v1xN8_Wq.woff2","assets/barlow-latin-400-qiz4-Cze.woff2","assets/barlow-latin-500-BPAOfeC8.woff2","assets/barlow-latin-600-DILqtrty.woff2","assets/main-B2JyxLd-.css","assets/main-tkIIqEBZ.js","assets/map-demo-CV_eDvVA.css","assets/map-demo-DFltUciA.js","assets/modulepreload-polyfill-P2Xu9kJm.js","assets/physics-lab-B7SPm8RU.js","assets/svg-_MwtOUqS.js","assets/tiles-DibQpxnO.js","brand/icon-base.svg","brand/icon.svg","brand/range-base.svg","favicon.svg","icons/apple-touch-icon-180.png","icons/favicon-32.png","icons/icon-192.png","icons/icon-512.png","icons/icon-maskable-512.png","./","logo.svg","manifest.webmanifest","map-demo.html","physics-lab.html"];
 const CACHE = "nextline-" + VERSION;
 const scope = self.registration.scope;
 const urlOf = (path) => new URL(path, scope).href;
